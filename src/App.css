@@ -1,0 +1,174 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-size: 1.6rem;
+}
+
+body {
+  background: repeating-linear-gradient(
+    90deg,
+    #b30000,
+    #b30000 50px,
+    #e60000 50px,
+    #e60000 100px
+  );
+}
+
+h1 {
+  font-family: 'Sancreek', cursive;
+  font-size: 7rem;
+  color: gold;
+  letter-spacing: 3px;
+  text-shadow: 
+    -3px -3px 0px #b30000,
+    3px -3px 0px #b30000,
+    -3px 3px 0px #b30000,
+    3px 3px 0px #b30000,
+    6px 6px 0px #660000,
+    9px 0px 0px black;
+  margin-bottom: 20px;
+}
+
+.fig-stage {
+  position: relative;
+  margin: 20px auto;
+  padding: 40px;
+  width: 350px;
+  height: 250px;
+  border: 4px solid gold;
+  border-radius: 12px;
+  background-color: #300;
+  box-shadow: 0 0 20px black, inset 0 0 15px #660000;
+  overflow: hidden;
+}
+
+.fig-spotlight {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 200, 0.55) 0%,
+    rgba(255, 255, 200, 0.25) 40%,
+    rgba(255, 255, 200, 0.05) 70%
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.fig-placeholder-text1, .fig-placeholder-text2, .fig-placeholder-text3 {
+  position: relative;
+  z-index: 2;
+  color: white;
+  font-size: 1.6rem;
+}
+
+.fig-placeholder {
+  margin: 20px auto;
+  padding: 40px;
+  border: 2px dashed #888;
+  width: 300px;
+}
+
+.fig-bubble {
+  position: relative;
+  margin: 30px auto;
+  padding: 20px 25px;
+  width: 320px;
+   background: #300;
+   color: gold;
+   font-size: 1.6rem;
+   border: 3px solid gold;
+   border-radius: 20px;
+   text-align: center;
+   box-shadow: 0 0 15px black;
+}
+
+.button-row {
+  margin-top: 20px;
+}
+
+.button-row button {
+  margin: 10px;
+  padding: 10px 20px;
+}
+
+.response-area {
+  margin-top: 30px;
+  font-style: italic;
+}
+
+button {
+  font-size: 1.6rem;
+  color: gold;
+  background: #300;
+  border: 3px solid gold;
+  padding: 12px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 10px black, inset 0 0 10px #660000;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px gold;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+input {
+  font-size: 1.6rem;
+  color: gold;
+  background: #200;
+  border: 3px solid gold;
+  padding: 12px 20px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 10px #660000, 0 0 10px black;
+}
+
+input::placeholder {
+  color: #ffdd77;
+  opacity: 0.8;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
