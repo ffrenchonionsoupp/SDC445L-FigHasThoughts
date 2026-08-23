@@ -1,90 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Fredoka', sans-serif;
+  background: repeating-linear-gradient(
+    90deg,
+    rgb(103, 81, 228, 0.45),
+    rgb(103, 81, 228, 0.45) 60px,
+    rgb(232, 217, 255, 0.45) 60px,
+    rgb(232, 217, 255, 0.45) 120px,
+    rgb(242, 224, 164, 0.45) 120px,
+    rgb(242, 224, 164, 0.45) 180px,
+    rgb(162, 48, 164, 0.45) 180px,
+    rgb(162, 48, 164, 0.45) 240px
+  );
+  margin: 0;
+  padding: 0;
+}
+
 .App {
   text-align: center;
   padding: 20px;
   font-size: 1.6rem;
 }
 
-body {
-  background: repeating-linear-gradient(
-    90deg,
-    #b30000,
-    #b30000 50px,
-    #e60000 50px,
-    #e60000 100px
-  );
+h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 5rem;
+  color: #A230A4;
+  letter-spacing: 2px;
+  /*text-shadow: 0px 0px 10px rgba(162, 48, 164, 0.4), 0px 0px 20px rgba(162, 48, 164, 0.2);*/
+  margin-bottom: 20px;
+
+  background: #F2E0A4;
+  padding: 20px 40px;
+  border: 4px solid #A230A4;
+  border-radius: 20px;
+  display: inline-block;
+  box-shadow: 0 0 10px rgba(162, 48, 164, 0.3), inset 0 0 10px rgba(255, 255, 255, 0.4);
 }
 
-h1 {
-  font-family: 'Sancreek', cursive;
-  font-size: 7rem;
-  color: gold;
-  letter-spacing: 3px;
-  text-shadow: 
-    -3px -3px 0px #b30000,
-    3px -3px 0px #b30000,
-    -3px 3px 0px #b30000,
-    3px 3px 0px #b30000,
-    6px 6px 0px #660000,
-    9px 0px 0px black;
-  margin-bottom: 20px;
+.fig-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 10px;
+  height: 350px;
+  margin-top: 20px;
+  margin-bottom: 40px;
 }
 
 .fig-stage {
   position: relative;
-  margin: 20px auto;
-  padding: 40px;
-  width: 350px;
-  height: 250px;
-  border: 4px solid gold;
-  border-radius: 12px;
-  background-color: #300;
-  box-shadow: 0 0 20px black, inset 0 0 15px #660000;
+  margin: 0;
+  padding: 20px;
+  width: 300px;
+  height: 300px;
+  border: 6px solid #A230A4;
+  border-radius: 20px;
+  background: #ddb5ee;
+  box-shadow: inset 0 0 30px rgba(255, 255, 255, 0.4), 0 0 25px rgba(162, 48, 164, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
   overflow: hidden;
 }
-
-.fig-spotlight {
+.fig-img {
+  width: 280px;
+  height: auto;
+  filter: drop-shadow(0px 0px 10px rgba(162, 48, 164, 0.4));
+  position: relative;
+  transform: translateY(30px);
+  z-index: 3;
+}
+/*.fig-spotlight {
   position: absolute;
   top: -40px;
   left: 50%;
   transform: translateX(-50%);
   width: 300px;
   height: 300px;
-  background: radial-gradient(
-    circle at center,
-    rgba(255, 255, 200, 0.55) 0%,
-    rgba(255, 255, 200, 0.25) 40%,
-    rgba(255, 255, 200, 0.05) 70%
-    transparent 100%
-  );
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.25) 40%, rgba(255, 255, 255, 0.05) 70%);
   pointer-events: none;
 }
+*/
 
-.fig-placeholder-text1, .fig-placeholder-text2, .fig-placeholder-text3 {
+.fig-placeholder-text1,
+.fig-placeholder-text2,
+.fig-placeholder-text3 {
   position: relative;
   z-index: 2;
-  color: white;
+  color: #4A2C59;
   font-size: 1.6rem;
 }
 
 .fig-placeholder {
   margin: 20px auto;
   padding: 40px;
-  border: 2px dashed #888;
+  border: 2px dashed #A230A4;
   width: 300px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.fig-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 300px;
+  width: 300px;
+  position: relative;
 }
 
 .fig-bubble {
-  position: relative;
-  margin: 30px auto;
-  padding: 20px 25px;
-  width: 320px;
-   background: #300;
-   color: gold;
-   font-size: 1.6rem;
-   border: 3px solid gold;
-   border-radius: 20px;
-   text-align: center;
-   box-shadow: 0 0 15px black;
+  margin: 0 0 0 10px;
+  padding: 5px 5px;
+  width: 260px;
+  background: #ddb5ee;
+  color: #4A2C59;
+  font-size: 1.6rem;
+  border: 3px solid #A230A4;
+  border-radius: 20px;
+  text-align: left;
+  transform: translateY(-200px);
+  /*box-shadow: 0 0 15px rgba(162, 48, 164, 0.3), inset 0 0 10px rgba(255, 255, 255, 0.4);*/
+}
+
+.fig-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -18px;
+  left: 20px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 15px solid #A230A4;
 }
 
 .button-row {
@@ -102,20 +152,21 @@ h1 {
 }
 
 button {
-  font-size: 1.6rem;
-  color: gold;
-  background: #300;
-  border: 3px solid gold;
+  font-size: 1.7rem;
+  font-family: 'Fredoka', sans-serif;
+  color: #A230A4;
+  background: #F2E0A4;
+  border: 3px solid #A230A4;
   padding: 12px 28px;
-  border-radius: 10px;
+  border-radius: 999px;
   cursor: pointer;
-  box-shadow: 0 0 10px black, inset 0 0 10px #660000;
+  box-shadow: 0 0 10px rgba(162, 48, 164, 0.3), inset 0 0 10px rgba(255, 255, 255, 0.4);
   transition: transform 0.1s ease, box-shadow 0.2s ease;
 }
 
 button:hover {
   transform: scale(1.05);
-  box-shadow: 0 0 15px gold;
+  box-shadow: 0 0 15px rgba(162, 48, 164, 0.5);
 }
 
 button:active {
@@ -124,51 +175,37 @@ button:active {
 
 input {
   font-size: 1.6rem;
-  color: gold;
-  background: #200;
-  border: 3px solid gold;
+  font-family: 'Fredoka', sans-serif;
+  color: #A230A4;
+  background: #F2E0A4;
+  border: 3px solid #A230A4;
   padding: 12px 20px;
   width: 320px;
   border-radius: 12px;
-  box-shadow: inset 0 0 10px #660000, 0 0 10px black;
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.4), 0 0 10px rgba(162, 48, 164, 0.3);
 }
 
 input::placeholder {
-  color: #ffdd77;
+  color: #A230A4;
   opacity: 0.8;
 }
 
-.App-logo {
-  height: 40vmin;
+input:focus {
+  outline: none;
+  border-color: #A230A4;
+}
+
+/*@keyframes floatSparkle {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-40px); opacity: 0; }
+}
+
+.fig-sparkle {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: radial-gradient(circle, #A230A4 0%, transparent 70%);
+  border-radius: 50%;
+  animation: floatSparkle 3s ease-in-out infinite;
   pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+}*/

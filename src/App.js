@@ -9,6 +9,9 @@ function App() {
   const [response, setResponse] = useState("");
   const [error, setError] = useState("");
 
+  const [talkSignal, setTalkSignal] = useState(0);
+  const [resetSignal, setResetSignal] = useState(0);
+
   //placeholders for responses (subject to change, maybe)
   const figAnswers = [
     "Fig is thinking about that one.",
@@ -31,8 +34,8 @@ function App() {
     const cleaned = question.trim();
 
     if (cleaned === "") {
-      setError("Fig can not answer a question that hasn't been asked.");
-      setResponse("...");
+      setError("Error");
+      setResponse("Fig can not answer a question that hasn't been asked.");
       return;
     }
 
@@ -40,26 +43,47 @@ function App() {
 
     const random = Math.floor(Math.random() * figAnswers.length);
     setResponse(figAnswers[random]);
+
+    setTalkSignal(Date.now());
   };
 
   const handleFigThoughts = () => {
     setError("");
     const random = Math.floor(Math.random() * figThoughts.length);
     setResponse(figThoughts[random]);
+
+    setTalkSignal(Date.now());
   };
 
   const handleClearStage = () => {
     setQuestion("");
     setResponse("");
     setError("");
+
+    setResetSignal(Date.now());
   };
 
   return (
     <div className="App">
       <h1>Fig Has Thoughts!</h1>
 
-      {/* Puppet Graphic placeholder*/}
-      <Fig />
+      {/* Puppet Graphic placeholder
+      <Fig 
+        triggerTalk={talkSignal}
+        resetSignal={resetSignal}
+      />*/}
+      <div className="fig-row">
+        <div className="fig-container">
+          <Fig triggerTalk={talkSignal} resetSignal={resetSignal} />
+        </div>
+
+        {response && (
+          <div className="fig-bubble">
+            <p>{response}</p>
+          </div>
+        )}
+        
+      </div>
 
       {/* Text field placeholder*/}
       <QuestionInput
@@ -74,10 +98,10 @@ function App() {
         <FigButton label="Clear Stage" onClick={handleClearStage} />
       </div>
 
-      {/* Response placeholder*/}
+      {/* Response placeholder
       <div className='fig-bubble'>
-        {response ? <p>{response}</p> : <p>[Fig's response appearance!]</p>}
-      </div>
+        {response ? <p>{response}</p> : <p></p>}
+      </div>*/}
     </div>
   );
 }
