@@ -2,12 +2,6 @@
 import { useState, useEffect } from "react";
 
 export default function Fig({ triggerTalk, resetSignal }) {
-        //<div className="fig-placeholder">
-        //    {/*Placeholde for Fig's sprites */}
-        //    <p>𐔌՞ ܸ.ˬ.ܸ՞𐦯</p>
-        //    <p>[Fig Appearance!]</p>
-        //    <p>This will be a graphic element later on!</p>
-        //</div>
         
     const [figImage, setFigImage] = useState("/fig_mouthclosed.png");
     const [isTalking, setIsTalking] = useState(false);
@@ -47,9 +41,7 @@ export default function Fig({ triggerTalk, resetSignal }) {
     }, [isTalking]);
 
     return (
-        <div className="fig-stage">
-        <div className="fig-spotlight"></div>
         <img src={figImage} alt="Fig" className="fig-img" />
-        </div>
+        
     );
 }

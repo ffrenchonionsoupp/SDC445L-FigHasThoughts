@@ -67,29 +67,31 @@ function App() {
     <div className="App">
       <h1>Fig Has Thoughts!</h1>
 
-      {/* Puppet Graphic placeholder
-      <Fig 
-        triggerTalk={talkSignal}
-        resetSignal={resetSignal}
-      />*/}
+      {/* Puppet Graphic placeholder*/}
       <div className="fig-row">
+        <div className="fig-frame">
         <div className="fig-container">
           <Fig triggerTalk={talkSignal} resetSignal={resetSignal} />
         </div>
+        </div>
 
         {response && (
+          <div className="bubble-frame">
           <div className="fig-bubble">
             <p>{response}</p>
+          </div>
           </div>
         )}
         
       </div>
 
       {/* Text field placeholder*/}
+      <div className="input-frame">
       <QuestionInput
         value={question}
         onChange={(e) => setQuestion(e.target.value)}
       />
+      </div>
 
       {/* Buttons placeholder*/}
       <div className='button-row'>
@@ -97,11 +99,6 @@ function App() {
         <FigButton label="Fig's Thoughts" onClick={handleFigThoughts} />
         <FigButton label="Clear Stage" onClick={handleClearStage} />
       </div>
-
-      {/* Response placeholder
-      <div className='fig-bubble'>
-        {response ? <p>{response}</p> : <p></p>}
-      </div>*/}
     </div>
   );
 }
